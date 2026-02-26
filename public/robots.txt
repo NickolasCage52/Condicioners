@@ -1,0 +1,13 @@
+# *
+User-agent: *
+Allow: /
+
+# *
+User-agent: *
+Disallow: /api/
+
+# Host
+Host: https://termoray.ru
+
+# Sitemaps
+Sitemap: https://termoray.ru/sitemap.xml
