@@ -1,9 +1,8 @@
 import { HeroSection } from "@/components/sections/HeroSection";
+import { PainFearsSection } from "@/components/sections/PainFearsSection";
 import { VideoSection } from "@/components/sections/VideoSection";
 import { AdvantagesSection } from "@/components/sections/AdvantagesSection";
-import { ServicesSection } from "@/components/sections/ServicesSection";
-import { CatalogSection } from "@/components/sections/CatalogSection";
-import { QuizSection } from "@/components/sections/QuizSection";
+import { TariffSection } from "@/components/sections/TariffSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { NewBuildingsSection } from "@/components/sections/NewBuildingsSection";
 import { BusinessSection } from "@/components/sections/BusinessSection";
@@ -19,11 +18,10 @@ export default function HomePage() {
     <>
       <FAQSchema />
       <HeroSection />
+      <PainFearsSection />
       <VideoSection />
       <AdvantagesSection />
-      <ServicesSection />
-      <CatalogSection />
-      <QuizSection />
+      <TariffSection />
       <ProcessSection />
       <NewBuildingsSection />
       <BusinessSection />

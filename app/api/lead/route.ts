@@ -3,7 +3,7 @@ import { NextRequest, NextResponse } from "next/server";
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
-    const { name, phone, source, quiz_data, telegram, comment, call_time, tag } =
+    const { name, phone, source, quiz_data, telegram, comment, call_time, tag, tariff } =
       body;
 
     if (!name || !phone) {
@@ -23,6 +23,7 @@ export async function POST(request: NextRequest) {
         `🏠 Данные квиза: ${JSON.stringify(quiz_data, null, 2)}`,
       telegram && `📱 Telegram: ${telegram}`,
       call_time && `⏰ Удобное время: ${call_time}`,
+      tariff && `📦 Тариф: ${tariff}`,
       comment && `💬 Комментарий: ${comment}`,
       `🕐 Время: ${new Date().toLocaleString("ru-RU")}`,
     ]

@@ -12,10 +12,10 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 const variants = {
-  primary: "bg-accent hover:bg-accent-dark text-white shadow-md",
-  secondary: "bg-terracotta-500 hover:bg-terracotta-600 text-white shadow-md",
-  outline: "border-2 border-accent text-accent hover:bg-accent hover:text-white",
-  ghost: "text-accent hover:bg-accent/10",
+  primary: "bg-terracotta-500 hover:bg-terracotta-600 text-white shadow-md",
+  secondary: "bg-secondary hover:bg-secondary-dark text-white shadow-md",
+  outline: "border-2 border-terracotta-500 text-terracotta-600 hover:bg-terracotta-50",
+  ghost: "text-terracotta-600 hover:bg-terracotta-50",
 };
 
 const sizes = {
@@ -34,7 +34,7 @@ export function Button({
   return (
     <button
       className={cn(
-        "inline-flex items-center justify-center font-semibold rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed",
+        "inline-flex items-center justify-center font-semibold rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-terracotta-500 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed",
         variants[variant],
         sizes[size],
         className

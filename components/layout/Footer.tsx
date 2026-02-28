@@ -10,6 +10,7 @@ const footerLinks = [
   { href: "/cases", label: "Кейсы" },
   { href: "/about", label: "О нас" },
   { href: "/contacts", label: "Контакты" },
+  { href: "/offer", label: "Коммерческое предложение" },
 ];
 
 export function Footer() {

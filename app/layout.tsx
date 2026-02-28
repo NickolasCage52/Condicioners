@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { Header } from "@/components/layout/Header";
-import { Footer } from "@/components/layout/Footer";
-import { QuizModal } from "@/components/quiz/QuizModal";
+import { LayoutSwitcher } from "@/components/layout/LayoutSwitcher";
 import { YandexMetrika } from "@/components/YandexMetrika";
 import { Calltracking } from "@/components/Calltracking";
 import { LocalBusinessSchema } from "@/components/LocalBusinessSchema";
@@ -40,10 +38,7 @@ export default function RootLayout({
       </head>
       <body className={`${inter.variable} font-sans antialiased`}>
         <HomeQuizProvider>
-          <Header />
-          <main>{children}</main>
-          <Footer />
-          <QuizModal />
+          <LayoutSwitcher>{children}</LayoutSwitcher>
         </HomeQuizProvider>
         <YandexMetrika />
         <Calltracking />

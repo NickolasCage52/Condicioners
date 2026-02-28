@@ -26,7 +26,7 @@ export function FAQSection() {
                 aria-expanded={openIndex === i}
               >
                 {item.q}
-                <span className="text-accent text-xl">
+                <span className="text-terracotta-500 text-xl">
                   {openIndex === i ? "−" : "+"}
                 </span>
               </button>
@@ -44,7 +44,7 @@ export function FAQSection() {
             href={siteConfig.telegram}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-accent font-medium hover:underline"
+            className="text-terracotta-600 font-medium hover:underline"
           >
             Задать вопрос мастеру в Telegram
           </a>

@@ -6,6 +6,11 @@ export function NewBuildingsSection() {
   return (
     <section className="py-16 lg:py-24 bg-terracotta-50/30">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
+        {newBuildingsContent.badge && (
+          <span className="inline-block px-4 py-2 rounded-full bg-terracotta-100 text-terracotta-700 text-sm font-medium mb-6">
+            {newBuildingsContent.badge}
+          </span>
+        )}
         <h2 className="text-3xl font-bold text-sand-900 mb-6">
           {newBuildingsContent.h2}
         </h2>

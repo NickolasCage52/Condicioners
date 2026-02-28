@@ -24,7 +24,7 @@ export default function NewBuildingsPage() {
           <h2 className="font-semibold text-sand-900 mb-4">
             Оставить заявку для новостройки
           </h2>
-          <LeadForm source="new_building" tag="новостройка" buttonText="Оставить заявку" showArea={true} />
+          <LeadForm source="new-building" tag="новостройка" buttonText="Оставить заявку" showArea={true} />
         </div>
       </div>
     </div>

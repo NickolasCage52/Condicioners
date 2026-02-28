@@ -7,8 +7,9 @@ import { siteConfig } from "@/content/site-content";
 import { useQuiz } from "@/components/HomeQuizProvider";
 
 const navItems = [
-  { href: "/catalog", label: "Каталог" },
+  { href: "/offer", label: "КП" },
   { href: "/services/installation", label: "Услуги" },
+  { href: "/#packages", label: "Пакеты" },
   { href: "/about", label: "О нас" },
   { href: "/cases", label: "Кейсы" },
   { href: "/#faq", label: "FAQ" },
@@ -48,7 +49,7 @@ export function Header() {
             <a
               href={`tel:${siteConfig.phoneRaw.replace(/\s/g, "")}`}
               className="hidden sm:block text-sand-800 font-semibold hover:text-accent transition-colors"
-              data-calltracking="main-phone"
+              data-calltracking="header-phone"
             >
               {siteConfig.phone}
             </a>
@@ -112,7 +113,7 @@ export function Header() {
             <a
               href={`tel:${siteConfig.phoneRaw.replace(/\s/g, "")}`}
               className="py-2 font-semibold"
-              data-calltracking="main-phone"
+              data-calltracking="header-phone"
             >
               {siteConfig.phone}
             </a>

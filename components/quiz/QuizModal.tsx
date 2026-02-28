@@ -69,7 +69,9 @@ export function QuizModal() {
           source: "quiz",
           quiz_data: answers,
           telegram: data.telegram || undefined,
-          call_time: data.callTime,
+          call_time: data.callTime
+            ? ({ morning: "Утром 9–12", afternoon: "Днём 12–17", evening: "Вечером 17–20" } as Record<string, string>)[data.callTime]
+            : undefined,
           consent: data.consent,
         }),
       });
@@ -232,9 +234,9 @@ export function QuizModal() {
                   className="w-full px-4 py-2 rounded-lg border border-sand-200 focus:ring-2 focus:ring-accent"
                 >
                   <option value="">Выберите</option>
-                  <option value="morning">Утро</option>
-                  <option value="day">День</option>
-                  <option value="evening">Вечер</option>
+                  <option value="morning">Утром 9–12</option>
+                  <option value="afternoon">Днём 12–17</option>
+                  <option value="evening">Вечером 17–20</option>
                 </select>
               </div>
               <div className="flex items-start gap-2">
