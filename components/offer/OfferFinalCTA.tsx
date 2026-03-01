@@ -1,10 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { tariffs, TELEGRAM_LINK } from "@/content/offer-data";
+import { tariffs } from "@/data/pricingData";
+import { TELEGRAM_LINK } from "@/content/offer-data";
+import { useTariffSelect } from "./TariffSelectContext";
 
 const schema = z.object({
   name: z.string().min(2, "Введите имя"),
@@ -25,16 +27,24 @@ function trackEvent(name: string) {
 export function OfferFinalCTA() {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const { selectedTariffId } = useTariffSelect();
 
   const {
     register,
     handleSubmit,
     formState: { errors, isSubmitting },
     getValues,
+    setValue,
   } = useForm<FormData>({
     resolver: zodResolver(schema),
     defaultValues: { tariff: "" },
   });
+
+  useEffect(() => {
+    if (selectedTariffId) {
+      setValue("tariff", selectedTariffId);
+    }
+  }, [selectedTariffId, setValue]);
 
   const onSubmit = async (data: FormData) => {
     setError(null);
