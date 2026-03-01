@@ -9,7 +9,6 @@ import { OfferDeliverables } from "./OfferDeliverables";
 import { OfferTariffs } from "./OfferTariffs";
 import { OfferProcess } from "./OfferProcess";
 import { OfferGuarantees } from "./OfferGuarantees";
-import { OfferExamples } from "./OfferExamples";
 import { OfferFAQ } from "./OfferFAQ";
 import { OfferFinalCTA } from "./OfferFinalCTA";
 
@@ -55,7 +54,6 @@ export function OfferPageClient() {
           </section>
           <OfferProcess />
           <OfferGuarantees />
-          <OfferExamples />
           <OfferFAQ />
           <OfferFinalCTA />
         </main>

@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "dev:turbo": "next dev --turbo",
+    "clean": "node -e \"try{require('fs').rmSync('.next',{recursive:true});console.log('.next cleared')}catch(e){}\"",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",

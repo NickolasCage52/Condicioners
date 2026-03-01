@@ -10,6 +10,7 @@ import { HomeQuizProvider } from "@/components/HomeQuizProvider";
 const inter = Inter({
   subsets: ["latin", "cyrillic"],
   variable: "--font-inter",
+  display: "swap",
 });
 
 export const metadata: Metadata = {

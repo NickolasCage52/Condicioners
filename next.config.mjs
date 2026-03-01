@@ -5,6 +5,8 @@ const nextConfig = {
   output: isGHPages ? "export" : undefined,
   basePath: isGHPages ? "/Condicioners" : "",
   assetPrefix: isGHPages ? "/Condicioners/" : "",
+  // Увеличиваем таймаут загрузки чанков (помогает при ChunkLoadError на путях с кириллицей)
+  staticPageGenerationTimeout: 120,
   webpack: (config, { dev, isServer }) => {
     if (dev && !isServer) {
       config.watchOptions = {

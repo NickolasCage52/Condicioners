@@ -31,9 +31,10 @@ const TABLE_GROUPS: { title: string; start: number; end: number }[] = [
   { title: "Сайт и дизайн", start: 3, end: 10 },
   { title: "Аналитика и интеграции", start: 10, end: 13 },
   { title: "Автоматизация", start: 13, end: 16 },
-  { title: "Реклама", start: 16, end: 19 },
-  { title: "SEO и масштабирование", start: 19, end: 24 },
-  { title: "Условия", start: 24, end: 26 },
+  { title: "Реклама", start: 16, end: 18 },
+  { title: "SEO и масштабирование", start: 18, end: 22 },
+  { title: "Авито", start: 22, end: 23 },
+  { title: "Условия", start: 23, end: 25 },
 ];
 
 export function OfferTariffs() {
